@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 5</title>
+</head>
+<body>
+
+    <script>
+        // 1. Define the 'oldFunction'
+        function oldFunction() {
+            // This function creates and returns a NEW, anonymous function
+            return function() {
+                alert("This is an original function.");
+            };
+        }
+
+        // 2. Call oldFunction, which returns the inner function
+        // We store that returned function in the variable 'myFunction'
+        let myFunction = oldFunction();
+
+        // 3. Now we call 'myFunction' to execute the code inside
+        myFunction();
+    </script>
+
+</body>
+</html>

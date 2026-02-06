@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Square Calculator</title>
+</head>
+<body>
+
+    <h3>Enter a number to square:</h3>
+    <input type="number" id="userNumber" placeholder="Type a number here">
+    
+    <button onclick="calculateSquare()">Calculate</button>
+
+    <p id="resultText"></p>
+
+    <script>
+        // The function that runs when the button is clicked
+        function calculateSquare() {
+            // Get the value the user typed into the input box
+            let input = document.getElementById("userNumber").value;
+
+            // Calculate the square
+            let squaredValue = input * input;
+
+            // Display the result in the <p> tag or an alert
+            // Method A: Show on page (cleaner)
+            document.getElementById("resultText").innerText = "The square of " + input + " is " + squaredValue;
+
+            // Method B: Show as popup (if you prefer)
+            // alert("The square of " + input + " is " + squaredValue);
+        }
+    </script>
+
+</body>
+</html>

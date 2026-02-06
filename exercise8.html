@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 8</title>
+</head>
+<body>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+
+    <button onclick="enter()">Enter</button>
+
+    <p id="resultDisplay"></p>
+
+    <script>
+        function enter() {
+            // 1. Get the value from the input box
+            let userValue = document.getElementById("numberInput").value;
+
+            // 2. Display it safely (This will NOT rewrite the document)
+            alert("You entered: " + userValue);
+
+            // OR, to display it on the page text instead of a popup:
+            // document.getElementById("resultDisplay").innerText = "You entered: " + userValue;
+        }
+    </script>
+
+</body>
+</html>
